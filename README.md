@@ -1,11 +1,11 @@
 # EventHive — Database Design & SQL Queries
 
-**Batch 8 · Assignment 3 (B8A3) · PostgreSQL**
 
 ## Project Overview
 
-EventHive is a relational database project for managing users, events, and ticket bookings. It models event organization, attendance, booking history, seat availability, and revenue reporting using PostgreSQL.
+EventHive is an event management and ticket booking system designed to simplify event organization, attendee management, and ticket reservations. It allows users to explore events, book tickets, track booking history, and manage cancellations.
 
+The system ensures accurate seat availability, prevents overbooking, and helps organizers monitor ticket sales and revenue while maintaining a smooth and reliable booking experience
 ## Entity Relationship Diagram (ERD)
 
 [View my EventHive ERD on DrawSQL](https://drawsql.app/teams/md-sizzad/diagrams/event-hive-erd)
@@ -56,13 +56,6 @@ The four reports are intended to be submitted in `queries.sql`.
 
 Query 4 groups events by ID and title to keep events with identical titles separate. Revenue is sorted in descending order, with event ID ascending as the tie-breaker.
 
-## Technologies Used
-
-- PostgreSQL
-- SQL
-- DrawSQL
-- Git and GitHub
-
 ## How to Run
 
 1. Clone or download this repository.
@@ -90,14 +83,8 @@ Topics covered:
 
 Each answer must be 2–4 minutes, according to the assignment instructions.
 
-## Assignment Reference
-
-[Official assignment repository](https://github.com/Apollo-Level2-Web-Dev/B8A3)
-
-[Demo submission](https://github.com/Apollo-Level2-Web-Dev/B8A3/blob/main/demo-submission/README.md)
-
 ## Author
 
-**Md Sizzad** (update if needed)
+**Md Sizzad Hosen**
 
 Batch 8 — Level 2 Web Development
