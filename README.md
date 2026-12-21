@@ -70,18 +70,23 @@ Using psql after the schema and sample data have been loaded:
 psql -d eventhive -f queries.sql
 ```
 
-## Viva Video
+## 🎥 Viva Video
 
-**Video link:** [Add your viva video URL here]
+**Complete Viva Video:** [Watch Viva Video](#)
 
-Topics covered:
+## 📚 Topics Covered
 
-1. Primary keys
-2. Foreign keys
-3. WHERE vs HAVING
-4. INNER JOIN vs LEFT JOIN
+The following database concepts were covered in this video session:
 
-Each answer must be 2–4 minutes, according to the assignment instructions.
+| No. | Topic | Video Link |
+|:---:|---|---|
+| 1 | Primary Keys | [Watch Video](https://drive.google.com/file/d/1kVnFPJU21J69SmTC6UxrnWU_XBrgexN6/view?usp=drive_link) |
+| 2 | Foreign Keys | [Watch Video](https://drive.google.com/file/d/1Oo1asLcYQgr3EcZbQxdHm17CxjKNP-Ei/view?usp=drive_link) |
+| 3 | WHERE vs HAVING | [Watch Video](https://drive.google.com/file/d/1G0aEbYAwLzeHJDOyS9ODeF-a1wFrzQGl/view?usp=drive_link) |
+| 4 | INNER JOIN vs LEFT JOIN | [Watch Video](https://drive.google.com/file/d/1gqBzwirmoN3qZn62axZiAP8tgnjgt_o_/view?usp=drive_link) |
+
+---
+
 
 ## Author
 
